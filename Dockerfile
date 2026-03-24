@@ -4,4 +4,4 @@ RUN apt-get update && \
     apt-get install -y widelands && \
     rm -rf /var/lib/apt/lists/*
 
-CMD ["widelands"]
+CMD ["/usr/games/widelands"]
